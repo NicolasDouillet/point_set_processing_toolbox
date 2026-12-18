@@ -5,15 +5,15 @@
     <param.email>nicolas.douillet9@gmail.com</param.email>
     <param.company />
     <param.summary>Toolbox for point set processing</param.summary>
-    <param.description>Toolbox for point set processing.</param.description>
+    <param.description>Some useful tools for point set processing</param.description>
     <param.screenshot>C:\Users\Nicolas\Pictures\Icônes\mtlb_PSP_toolbox_logo_256.png</param.screenshot>
-    <param.version>2.3</param.version>
+    <param.version>2.3.1</param.version>
     <param.output>${PROJECT_ROOT}\Point set processing toolbox.mltbx</param.output>
     <param.products.name />
     <param.products.id />
     <param.products.version />
     <param.platforms />
-    <param.guid>58b8996f-bf57-4fd3-937d-49f99960364c</param.guid>
+    <param.guid>6c0d85fc-2e58-4083-bf09-024873223374</param.guid>
     <param.exclude.filters />
     <param.exclude.pcodedmfiles>true</param.exclude.pcodedmfiles>
     <param.examples />
